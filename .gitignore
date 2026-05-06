@@ -1,0 +1,25 @@
+# TERRAFORM
+*.tfstate
+*.tfstate.*
+crash.log
+.terraform/
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# NODE.JS (Tus Lambdas)
+node_modules/
+npm-debug.log*
+
+# AWS Y VARIABLES DE ENTORNO
+.env
+.env.*
+.aws/
+credentials
+
+# SISTEMA OPERATIVO
+.DS_Store
+Thumbs.db
