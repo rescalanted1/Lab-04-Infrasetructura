@@ -16,7 +16,7 @@ resource "aws_lambda_function" "upload_lambda" {
 
   vpc_config {
     subnet_ids         = [aws_subnet.private_a.id, aws_subnet.private_b.id]
-    security_group_ids = [aws_security_group.upload_lambda_sg.id]
+    security_group_ids = [aws_security_group.sg_upload.id]
   }
 
   environment {

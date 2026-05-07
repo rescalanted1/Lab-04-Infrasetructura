@@ -20,3 +20,8 @@ variable "vpc_cidr" {
     type        = string
     default     = "10.0.0.0/16"
 }
+
+variable "aws_profile" {
+    description = "Perfil de AWS CLI a utilizar"
+    type        = string
+}

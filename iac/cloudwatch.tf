@@ -1,5 +1,9 @@
+resource "aws_sns_topic" "alerts" {
+  name = "${var.project_name}-${var.environment}-alerts-topic"
+}
+
 resource "aws_sns_topic" "dlq_alarm" {
-  name = "dlq_alarm-${local.env}-topic"
+  name = "dlq_alarm-${var.environment}-topic"
 }
 
 resource "aws_cloudwatch_metric_alarm" "dlq_messages_alarm" {
