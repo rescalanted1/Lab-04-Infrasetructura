@@ -1,11 +1,21 @@
 #S3 BUCKET
 resource "aws_s3_bucket" "images" {
   bucket = "${var.project_name}-${var.environment}-images"
-
+  force_destroy=true
   tags = {
     Name        = "${var.project_name}-images-bucket"
     Environment = var.environment
   }
+}
+
+resource "aws_s3_object" "uploads_folder" {
+  bucket = aws_s3_bucket.images.id
+  key    = "uploads/"
+}
+
+resource "aws_s3_object" "processed_folder" {
+  bucket = aws_s3_bucket.images.id
+  key    = "processed/"
 }
 
 # PRIVACIDAD
