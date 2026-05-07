@@ -1,4 +1,3 @@
-# TERRAFORM
 *.tfstate
 *.tfstate.*
 crash.log
@@ -9,17 +8,32 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+.terraform.lock.hcl
+.terraform.tfstate.lock.info
 
-# NODE.JS (Tus Lambdas)
 node_modules/
 npm-debug.log*
+yarn-error.log*
+package-lock.json
+.npm
 
-# AWS Y VARIABLES DE ENTORNO
 .env
 .env.*
 .aws/
 credentials
+~/.aws/
 
-# SISTEMA OPERATIVO
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
+*~
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+dist/
+build/
+*.zip
